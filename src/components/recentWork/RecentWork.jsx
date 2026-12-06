@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef } from "react";
+import { useTheme } from "../../theme";
 import GitHubCalendar from "react-github-calendar";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -9,6 +10,7 @@ gsap.registerPlugin(ScrollTrigger);
 const GITHUB_USERNAME = "prathamrohatgi26";
 
 const RecentWork = () => {
+  const theme = useTheme();
   const [stats, setStats] = useState(null);
   const sectionRef = useRef(null);
   const statsRef = useRef(null);
@@ -92,7 +94,7 @@ const RecentWork = () => {
               blockSize={12}
               blockMargin={5}
               fontSize={14}
-              colorScheme="light"
+              colorScheme={theme}
             />
           </div>
         </div>

@@ -126,3 +126,25 @@
     column-gap: 0;
   }
 }
+
+/* theme toggle sits at the end of the bar; the menu takes the space before it */
+.nav__menu {
+  margin-left: auto;
+}
+
+.nav__actions {
+  display: flex;
+  align-items: center;
+  column-gap: 0.75rem;
+}
+
+@media screen and (max-width: 768px) {
+  .nav__actions {
+    margin-left: auto;
+  }
+
+  .nav__toggle {
+    font-size: 1.1rem;
+    cursor: pointer;
+  }
+}

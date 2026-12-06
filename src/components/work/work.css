@@ -3,7 +3,7 @@
   background: linear-gradient(
     180deg,
     var(--body-color) 0%,
-    hsl(var(--hue), var(--sat), 94%) 50%,
+    var(--surface-muted) 50%,
     var(--body-color) 100%
   );
   padding-bottom: 4rem;
@@ -22,7 +22,7 @@
   border-radius: 1rem;
   overflow: hidden;
   box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
-  border: 1px solid rgba(0, 0, 0, 0.06);
+  border: 1px solid var(--border-color);
   position: relative;
   transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1),
     box-shadow 0.4s ease;

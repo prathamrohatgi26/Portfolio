@@ -271,3 +271,28 @@ img {
   content: "/>";
   margin-left: 0.3em;
 }
+
+/*=============== THEME TOKENS ===============*/
+:root {
+  --border-color: rgba(0, 0, 0, 0.08);
+  --surface-muted: hsl(var(--hue), var(--sat), 94%);
+  color-scheme: light;
+}
+
+/* Dark: the same greys, inverted. Buttons flip to light-on-dark automatically
+   because they use --title-color for the fill and --container-color for the text. */
+:root[data-theme="dark"] {
+  --title-color: hsl(var(--hue), var(--sat), 90%);
+  --title-color-dark: hsl(var(--hue), var(--sat), 100%);
+  --text-color: hsl(var(--hue), var(--sat), 66%);
+  --body-color: hsl(var(--hue), var(--sat), 8%);
+  --container-color: hsl(var(--hue), var(--sat), 12%);
+  --border-color: rgba(255, 255, 255, 0.1);
+  --surface-muted: hsl(var(--hue), var(--sat), 11%);
+  --code-name: hsl(var(--hue), var(--sat), 90%);
+  --code-attr: hsl(var(--hue), var(--sat), 70%);
+  --code-string: hsl(var(--hue), var(--sat), 60%);
+  --code-punct: hsl(var(--hue), var(--sat), 45%);
+  --code-guide: hsl(var(--hue), var(--sat), 24%);
+  color-scheme: dark;
+}

@@ -22,7 +22,7 @@
 .shorts__step {
   position: relative;
   background-color: var(--container-color);
-  border: 1px solid rgba(0, 0, 0, 0.06);
+  border: 1px solid var(--border-color);
   border-radius: 1rem;
   box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
   padding: 1.25rem;
@@ -117,7 +117,7 @@
   background-color: var(--container-color);
   position: relative;
   overflow: hidden;
-  border: 1px solid rgba(0, 0, 0, 0.06);
+  border: 1px solid var(--border-color);
   border-radius: 1rem;
   box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
   padding: 1.25rem;
@@ -190,7 +190,7 @@
 .shorts__script {
   margin: 0;
   background-color: var(--container-color);
-  border: 1px solid rgba(0, 0, 0, 0.06);
+  border: 1px solid var(--border-color);
   border-radius: 1rem;
   box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
   overflow: hidden;
@@ -201,7 +201,7 @@
   font-size: var(--smaller-font-size);
   color: var(--code-attr);
   padding: 0.6rem 1.25rem;
-  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  border-bottom: 1px solid var(--border-color);
 }
 
 .shorts__json {

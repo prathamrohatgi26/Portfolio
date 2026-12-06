@@ -1,5 +1,6 @@
 import React from "react";
 import "./header.css";
+import ThemeToggle from "../theme/ThemeToggle";
 import { useState } from "react";
 
 const Header = () => {
@@ -102,8 +103,11 @@ const Header = () => {
           ></i>
         </div>
 
-        <div className="nav__toggle" onClick={() => setToggle(!Toggle)}>
-          <i className="uil uil-apps"></i>
+        <div className="nav__actions">
+          <ThemeToggle />
+          <div className="nav__toggle" onClick={() => setToggle(!Toggle)}>
+            <i className="uil uil-apps"></i>
+          </div>
         </div>
       </nav>
     </header>

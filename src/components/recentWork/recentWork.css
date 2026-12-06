@@ -16,7 +16,7 @@
 
 .recent-work__stat {
   background-color: var(--container-color);
-  border: 1px solid rgba(0, 0, 0, 0.08);
+  border: 1px solid var(--border-color);
   border-radius: 1.25rem;
   padding: 1.5rem 1rem;
   text-align: center;
@@ -50,7 +50,7 @@
 /*=============== CALENDAR CARD ===============*/
 .recent-work {
   background-color: var(--container-color);
-  border: 1px solid rgba(0, 0, 0, 0.08);
+  border: 1px solid var(--border-color);
   border-radius: 1.25rem;
   overflow: hidden;
   margin-bottom: 2rem;
@@ -62,8 +62,8 @@
   align-items: center;
   gap: 0.75rem;
   padding: 0.85rem 1.25rem;
-  background-color: hsl(var(--hue), var(--sat), 94%);
-  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  background-color: var(--surface-muted);
+  border-bottom: 1px solid var(--border-color);
 }
 
 .recent-work__dots {
