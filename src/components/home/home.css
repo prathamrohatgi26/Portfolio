@@ -248,3 +248,45 @@
     font-size: clamp(1.6rem, 8.6vw, 2.25rem);
   }
 }
+
+/*=============== HERO: code-styled frame ===============*/
+/* The real content sits inside <Pratham ...> ... </Pratham>, with an editor-style indent guide. */
+.code--tag {
+  margin-bottom: var(--mb-0-75);
+}
+
+.code--tag:last-child {
+  margin: var(--mb-0-75) 0 0;
+}
+
+.home__code-body {
+  border-left: 1.5px solid var(--code-guide);
+  padding-left: 1.5rem;
+  margin-left: 0.4rem;
+}
+
+.home__code-body .home__description {
+  margin-bottom: var(--mb-2);
+  line-height: 1.6;
+}
+
+@media screen and (max-width: 576px) {
+  .code--tag {
+    font-size: var(--smaller-font-size);
+  }
+
+  .home__code-body {
+    padding-left: 1rem;
+    margin-left: 0.25rem;
+  }
+
+  /* the name line needs the room inside the indent */
+  .home__title {
+    font-size: clamp(1.5rem, 8vw, 2.25rem);
+  }
+}
+
+/* space between the name and the description now that the subtitle is gone */
+.home__code-body .home__title {
+  margin-bottom: var(--mb-0-75);
+}

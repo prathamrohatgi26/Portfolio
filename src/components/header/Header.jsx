@@ -71,6 +71,19 @@ const Header = () => {
             </li>
             <li className="nav__item">
               <a
+                href="#shorts-factory"
+                onClick={() => setActiveNav("#shorts-factory")}
+                className={
+                  activeNav === "#shorts-factory"
+                    ? "nav__link active-link"
+                    : "nav__link "
+                }
+              >
+                <i className="uil uil-youtube nav__icon"></i>Shorts
+              </a>
+            </li>
+            <li className="nav__item">
+              <a
                 href="#contact"
                 onClick={() => setActiveNav("#contact")}
                 className={

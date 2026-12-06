@@ -58,7 +58,7 @@ const RecentWork = () => {
     <section className="section" id="recent-work" ref={sectionRef}>
       <div className="container">
         <h2 className="section__title">Recent Activity</h2>
-        <span className="section__subtitle">My GitHub contributions</span>
+        <span className="section__subtitle">GitHub contributions over the last year</span>
 
         <div className="recent-work__stats" ref={statsRef}>
           <div className="recent-work__stat">

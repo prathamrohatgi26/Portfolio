@@ -108,3 +108,46 @@
     grid-template-columns: repeat(2, 1fr);
   }
 }
+
+/*=============== ABOUT: stats as code ===============*/
+.about__info {
+  display: block;
+  margin-bottom: var(--mb-2);
+}
+
+.code--block {
+  display: inline-block;
+  margin: 0;
+  padding: 1rem 1.5rem 1rem 1rem;
+  background-color: var(--container-color);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: 0.75rem;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+  text-align: left;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.code__line {
+  display: block;
+}
+
+.code__ln {
+  display: inline-block;
+  width: 1.5rem;
+  margin-right: 0.75rem;
+  text-align: right;
+  color: var(--code-punct);
+  user-select: none;
+}
+
+@media screen and (max-width: 576px) {
+  .code--block {
+    display: block;
+    font-size: var(--smaller-font-size);
+  }
+}
+
+.about__description {
+  line-height: 1.7;
+}

@@ -166,3 +166,10 @@ a.contact__card:hover {
 a.contact__card:hover .contact__button-icon {
   transform: translateX(0.25rem);
 }
+
+/* contact headings as code comments */
+.contact__title::before {
+  content: "// ";
+  font-family: var(--code-font);
+  color: var(--code-punct);
+}

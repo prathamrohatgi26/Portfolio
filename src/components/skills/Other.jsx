@@ -12,14 +12,14 @@ const Other = () => {
             <i className="bx bxl-nodejs"></i>
             <div>
               <h3 className="skills__name">NodeJS</h3>
-              <span className="skills__level">Advance</span>
+              <span className="skills__level">Advanced</span>
             </div>
           </div>
           <div className="skills__data">
             <i className="bx bx-bolt-circle"></i>
             <div>
               <h3 className="skills__name">Fastify</h3>
-              <span className="skills__level">Advance</span>
+              <span className="skills__level">Advanced</span>
             </div>
           </div>
           <div className="skills__data">

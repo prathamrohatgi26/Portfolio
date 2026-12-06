@@ -26,6 +26,49 @@ const STEPS = [
   { icon: "bx bxl-youtube", title: "Publish", text: "YouTube API upload & scheduling" },
 ];
 
+// A trimmed real script from the GTA 6 channel: this is the pipeline's whole input.
+const SAMPLE = `{
+  "title": "Don't eat this box in GTA 6…",
+  "voice": "am_michael",
+  "speed": 1.25,
+  "target_seconds": [30, 45],
+  "scenes": [
+    {
+      "text": "*GTA 6* has a secret *Backrooms*.",
+      "move": "punch_in"
+    },
+    {
+      "text": "Drive north of *Millport*…",
+      "asset": "map.jpg"
+    }
+  ]
+}`;
+
+// Minimal JSON highlighter: keys, strings, numbers and punctuation.
+const TOKEN = /("(?:[^"\\]|\\.)*")(\s*:)?|(-?\d+(?:\.\d+)?)|([{}[\],])/g;
+const highlight = (src) => {
+  const out = [];
+  let last = 0;
+  let m;
+  while ((m = TOKEN.exec(src))) {
+    if (m.index > last) out.push(src.slice(last, m.index));
+    const [whole, str, colon, num, punct] = m;
+    const k = m.index;
+    if (str && colon) {
+      out.push(<span className="code__attr" key={k}>{str}</span>, <span className="code__punct" key={k + "c"}>{colon}</span>);
+    } else if (str) {
+      out.push(<span className="code__string" key={k}>{str}</span>);
+    } else if (num) {
+      out.push(<span className="code__name" key={k}>{num}</span>);
+    } else {
+      out.push(<span className="code__punct" key={k}>{punct || whole}</span>);
+    }
+    last = k + whole.length;
+  }
+  out.push(src.slice(last));
+  return out;
+};
+
 const STATS = [
   { value: "$0", label: "per video, runs fully local" },
   { value: "4–5", label: "Shorts a day" },
@@ -45,16 +88,24 @@ const ShortsFactory = () => {
           entirely on a MacBook, with no paid APIs, and powers two faceless channels.
         </p>
 
-        <ol className="shorts__steps">
-          {STEPS.map((s, i) => (
-            <li className="shorts__step" key={s.title}>
-              <i className={`${s.icon} shorts__step-icon`}></i>
-              <span className="shorts__step-num">0{i + 1}</span>
-              <h3 className="shorts__step-title">{s.title}</h3>
-              <p className="shorts__step-text">{s.text}</p>
-            </li>
-          ))}
-        </ol>
+        <div className="shorts__pipeline">
+          <figure className="shorts__script">
+            <figcaption className="shorts__file">short.json</figcaption>
+            <pre className="code shorts__json">{highlight(SAMPLE)}</pre>
+          </figure>
+
+          <ol className="shorts__steps">
+            {STEPS.map((s) => (
+              <li className="shorts__step" key={s.title}>
+                <i className={`${s.icon} shorts__step-icon`}></i>
+                <div>
+                  <h3 className="shorts__step-title">{s.title}</h3>
+                  <p className="shorts__step-text">{s.text}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </div>
 
         <div className="shorts__stats">
           {STATS.map((s) => (

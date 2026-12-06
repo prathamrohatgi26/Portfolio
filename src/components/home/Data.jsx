@@ -3,6 +3,22 @@ import React from "react";
 const Data = () => {
   return (
     <div className="home__data">
+      {/* decorative JSX tags around the real content; hidden from screen readers */}
+      <div className="code code--tag" aria-hidden="true">
+        <span className="code__punct">&lt;</span>
+        <span className="code__name">Engineer</span>
+        <br />
+        <span className="code__indent" />
+        <span className="code__attr">stack</span>
+        <span className="code__punct">=</span>
+        <span className="code__string">&quot;full&quot;</span>{" "}
+        <span className="code__attr">city</span>
+        <span className="code__punct">=</span>
+        <span className="code__string">&quot;Bangalore&quot;</span>
+        <span className="code__punct">&gt;</span>
+      </div>
+
+      <div className="home__code-body">
       <h1 className="home__title">
         Pratham Rohatgi
         <svg
@@ -55,7 +71,6 @@ const Data = () => {
           ></path>
         </svg>
       </h1>
-      <h3 className="home__subtitle">Full Stack Engineer</h3>
       <p className="home__description">
         At Primetrace, I craft fast, polished React interfaces for consumer
         apps and the Node and PostgreSQL services behind them.
@@ -81,6 +96,13 @@ const Data = () => {
           ></path>
         </svg>
       </a>
+      </div>
+
+      <div className="code code--tag" aria-hidden="true">
+        <span className="code__punct">&lt;/</span>
+        <span className="code__name">Engineer</span>
+        <span className="code__punct">&gt;</span>
+      </div>
     </div>
   );
 };

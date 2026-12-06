@@ -45,28 +45,28 @@ const Frontend = () => {
             <i className="bx bxl-react"></i>
             <div>
               <h3 className="skills__name">ReactJS</h3>
-              <span className="skills__level">Advance</span>
+              <span className="skills__level">Advanced</span>
             </div>
           </div>
           <div className="skills__data">
             <i className="bx bxl-javascript"></i>
             <div>
               <h3 className="skills__name">NextJS</h3>
-              <span className="skills__level">Advance</span>
+              <span className="skills__level">Advanced</span>
             </div>
           </div>
           <div className="skills__data">
             <i className="bx bxl-javascript"></i>
             <div>
               <h3 className="skills__name">JS/TS</h3>
-              <span className="skills__level">Advance</span>
+              <span className="skills__level">Advanced</span>
             </div>
           </div>
           <div className="skills__data">
             <i className="bx bxl-tailwind-css"></i>
             <div>
               <h3 className="skills__name">Tailwind</h3>
-              <span className="skills__level">Advance</span>
+              <span className="skills__level">Advanced</span>
             </div>
           </div>
         </div>
@@ -76,7 +76,7 @@ const Frontend = () => {
             <i className="bx bxl-css3"></i>
             <div>
               <h3 className="skills__name">CSS/SCSS</h3>
-              <span className="skills__level">Advance</span>
+              <span className="skills__level">Advanced</span>
             </div>
           </div>
           <div className="skills__data">
@@ -97,7 +97,7 @@ const Frontend = () => {
             <i className="bx bxl-git"></i>
             <div>
               <h3 className="skills__name">Git</h3>
-              <span className="skills__level">Advance</span>
+              <span className="skills__level">Advanced</span>
             </div>
           </div>
         </div>
