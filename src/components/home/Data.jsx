@@ -55,10 +55,10 @@ const Data = () => {
           ></path>
         </svg>
       </h1>
-      <h3 className="home__subtitle">Frontend Engineer</h3>
+      <h3 className="home__subtitle">Full Stack Engineer</h3>
       <p className="home__description">
-       B.Tech. Computer & Communication, 2023
-       Manipal University Jaipur
+        At Primetrace, I craft fast, polished React interfaces for consumer
+        apps and the Node and PostgreSQL services behind them.
       </p>
 
       <a href="#contact" className="button button--flex">

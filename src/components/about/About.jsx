@@ -16,22 +16,22 @@ const About = () => {
         <div className="about__data">
           <Info />
           <p className="about__description">
-            A Frontend Engineer based in Bangalore, India, with a passion for
-            building fast, scalable, and visually engaging web applications. I
-            love working with modern web technologies and continuously challenge
-            myself to learn and explore new areas in development.
+            Full Stack Engineer at Primetrace (Kutumb) in Bangalore, with 3+
+            years of taking consumer products from first sketch to production.
             <br></br>
             <br></br>
-            Currently, I work at Primetrace (Kutumb), where I focus on creating
-            efficient, high-performance web platforms while ensuring great user
-            experience and clean architecture. With nearly 3 years of
-            experience, I’ve worked with technologies like Next.js, React.js,
-            Svelte, React Native, Node, PostgreSQL, and Supabase, delivering
-            reliable and user-focused solutions.
+            I started on the frontend, building creator tools: rich editors
+            with drag-and-drop, media upload and review workflows, and the
+            internal dashboards teams rely on every day. In 2026 I moved
+            towards the backend, designing APIs, background jobs and real-time
+            features in Node and PostgreSQL.
             <br></br>
             <br></br>
-            Beyond frontend, I'm also exploring SEO optimization and backend
-            development to grow into a more versatile, full-stack role.
+            I care about interfaces that feel instant, code that&apos;s easy for
+            the next person to change, and shipping in small steps: measure with
+            analytics and A/B experiments, then iterate. Lately I&apos;ve been
+            bringing AI into products and workflows, from content analysis tools
+            to fully automated video pipelines.
           </p>
 
           <a href={CV} download="" className="button button--flex">

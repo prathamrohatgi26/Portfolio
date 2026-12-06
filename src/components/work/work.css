@@ -151,31 +151,29 @@
 
 @media screen and (max-width: 576px) {
   .work__container {
-    grid-template-columns: 1fr;
-    max-width: 320px;
-    margin-left: auto;
-    margin-right: auto;
-    gap: 1rem;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
   }
 
   .work__img {
-    height: 180px;
+    height: 100px;
   }
 
   .work__info {
-    padding: 0.75rem;
+    padding: 0.6rem;
+  }
+
+  .work__title {
+    font-size: var(--smaller-font-size);
   }
 }
 
-@media screen and (max-width: 350px) {
+@media screen and (max-width: 320px) {
   .work__container {
     grid-template-columns: 1fr;
-    max-width: 280px;
-    margin-left: auto;
-    margin-right: auto;
   }
 
   .work__img {
-    height: 150px;
+    height: 140px;
   }
 }

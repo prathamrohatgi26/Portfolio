@@ -1,19 +1,18 @@
-import React, { useRef } from "react";
-import emailjs from "@emailjs/browser";
+import React from "react";
 import "./contact.css";
 
+const WHATSAPP_NUMBER = "918126005059";
+const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}`;
+
 const Contact = () => {
-  const form = useRef();
-
-  const sendEmail = (e) => {
+  // Opens WhatsApp (app or web) with the message pre-filled; nothing is sent until the visitor taps send.
+  const sendWhatsApp = (e) => {
     e.preventDefault();
-
-    emailjs.sendForm(
-      "service_j26vlkz",
-      "template_l2930ve",
-      form.current,
-      "T_3d3YW4KzGnJ_fr4"
-    );
+    const data = new FormData(e.target);
+    const name = (data.get("name") || "").trim();
+    const message = (data.get("message") || "").trim();
+    const text = name ? `Hi Pratham, I'm ${name}. ${message}` : `Hi Pratham, ${message}`;
+    window.open(`${WHATSAPP_URL}?text=${encodeURIComponent(text)}`, "_blank", "noopener");
     e.target.reset();
   };
   return (
@@ -23,7 +22,7 @@ const Contact = () => {
 
       <div className="contact__container container grid">
         <div className="contact__content">
-          <h3 className="contact__title">Via</h3>
+          <h3 className="contact__title">Find me on</h3>
           <div className="contact__info">
             <div className="contact__card">
               <i className="bx bx-mail-send contact__card-icon"></i>
@@ -34,12 +33,20 @@ const Contact = () => {
               </span>
             </div>
 
-            <div className="contact__card">
+            <a
+              className="contact__card"
+              href={WHATSAPP_URL}
+              target="_blank"
+              rel="noreferrer"
+            >
               <i className="bx bxl-whatsapp contact__card-icon"></i>
 
-              <h3 className="contact__card-title">Whatsapp</h3>
+              <h3 className="contact__card-title">WhatsApp</h3>
               <span className="contact__card-data">+91 8126005059</span>
-            </div>
+              <span className="contact__button">
+                Chat now <i className="bx bx-right-arrow-alt contact__button-icon"></i>
+              </span>
+            </a>
 
             <div className="contact__card">
               <i className="bx bxl-discord-alt contact__card-icon"></i>
@@ -50,44 +57,34 @@ const Contact = () => {
           </div>
         </div>
         <div className="contact__content">
-          <h3 className="contact__title">Send a Message!</h3>
+          <h3 className="contact__title">Drop me a message</h3>
 
           <form
-            action=""
-            ref={form}
-            onSubmit={sendEmail}
+            onSubmit={sendWhatsApp}
             className="contact__form"
           >
             <div className="contact__form-div">
-              <label className="contact__form-tag">Name</label>
+              <label className="contact__form-tag">Your name</label>
               <input
                 type="text"
                 name="name"
                 className="contact__form-input"
-                placeholder="Insert your Name"
-              />
-            </div>
-            <div className="contact__form-div">
-              <label className="contact__form-tag">Mail</label>
-              <input
-                type="email"
-                name="email"
-                className="contact__form-input"
-                placeholder="Insert your Email"
+                placeholder="What should I call you?"
               />
             </div>
             <div className="contact__form-div contact__form-area">
-              <label className="contact__form-tag">Message</label>
+              <label className="contact__form-tag">Your message</label>
               <textarea
                 name="message"
                 cols="30"
                 rows="10"
                 className="contact__form-input"
-                placeholder="Insert your Message"
+                placeholder="Tell me about your project, role or idea"
+                required
               ></textarea>
             </div>
-            <button href="#contact" className="button button--flex">
-              Send Message
+            <button type="submit" className="button button--flex">
+              Continue on WhatsApp
               <svg
                 className="button__icon"
                 xmlns="http://www.w3.org/2000/svg"

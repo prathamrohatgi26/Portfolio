@@ -1,5 +1,4 @@
 import Work1 from "../../assets/work1.webp";
-import Work2 from "../../assets/work2.webp";
 import Work7 from "../../assets/makemyweb.webp";
 import Work8 from "../../assets/view.webp";
 import Work9 from "../../assets/work7.webp";
@@ -90,11 +89,6 @@ export const projectsData = [
     image: Work1,
     title: "LENS Corporation Website",
     link: "https://lenscorp.ai/",
-  },
-  {
-    image: Work2,
-    title: "Weather App",
-    link: "https://react-weather-app-lemon.vercel.app/",
   },
 ];
 

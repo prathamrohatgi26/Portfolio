@@ -93,6 +93,12 @@
 
   .about__description {
     padding: 0;
+    text-align: left;
+    line-height: 1.7;
+  }
+
+  .about__subtitle {
+    font-size: var(--smaller-font-size);
   }
 }
 

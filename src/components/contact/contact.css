@@ -120,4 +120,49 @@
   .contact__form {
     width: 100%;
   }
+
+  .contact__form-div {
+    margin: 0 0 var(--mb-2);
+  }
+
+  .contact__content button {
+    margin-left: 0;
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* WhatsApp card is a link */
+a.contact__card {
+  display: block;
+  color: var(--text-color);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+a.contact__card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+}
+
+.contact__card-data {
+  display: block;
+  margin-bottom: var(--mb-0-75);
+}
+
+.contact__button {
+  color: var(--text-color);
+  font-size: var(--small-font-size);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  column-gap: 0.25rem;
+}
+
+.contact__button-icon {
+  font-size: 1rem;
+  transition: transform 0.3s;
+}
+
+a.contact__card:hover .contact__button-icon {
+  transform: translateX(0.25rem);
 }

@@ -231,3 +231,20 @@
     height: 22px;
   }
 }
+
+/* keep the wave on the same line as the name on every phone */
+.home__title {
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.home__hand {
+  flex-shrink: 0;
+}
+
+@media screen and (max-width: 576px) {
+  .home__title {
+    font-size: clamp(1.6rem, 8.6vw, 2.25rem);
+  }
+}

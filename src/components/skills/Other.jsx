@@ -3,11 +3,56 @@ import React from "react";
 const Other = () => {
   return (
     <div className="skills__content">
-      <h3 className="skills__title">Backend / Other</h3>
+      <h3 className="skills__title">Backend &amp; Cloud</h3>
       <span className="imp" style={{ visibility: "hidden" }}>!important</span>
 
       <div className="skills__box">
         <div className="skills__group">
+          <div className="skills__data">
+            <i className="bx bxl-nodejs"></i>
+            <div>
+              <h3 className="skills__name">NodeJS</h3>
+              <span className="skills__level">Advance</span>
+            </div>
+          </div>
+          <div className="skills__data">
+            <i className="bx bx-bolt-circle"></i>
+            <div>
+              <h3 className="skills__name">Fastify</h3>
+              <span className="skills__level">Advance</span>
+            </div>
+          </div>
+          <div className="skills__data">
+            <i className="bx bxl-postgresql"></i>
+            <div>
+              <h3 className="skills__name">PostgreSQL</h3>
+              <span className="skills__level">Intermediate</span>
+            </div>
+          </div>
+          <div className="skills__data">
+            <i className="bx bx-data"></i>
+            <div>
+              <h3 className="skills__name">Redis</h3>
+              <span className="skills__level">Intermediate</span>
+            </div>
+          </div>
+        </div>
+
+        <div className="skills__group">
+          <div className="skills__data">
+            <i className="bx bxl-aws"></i>
+            <div>
+              <h3 className="skills__name">AWS</h3>
+              <span className="skills__level">Intermediate</span>
+            </div>
+          </div>
+          <div className="skills__data">
+            <i className="bx bxl-docker"></i>
+            <div>
+              <h3 className="skills__name">Docker</h3>
+              <span className="skills__level">Intermediate</span>
+            </div>
+          </div>
           <div className="skills__data">
             <i className="bx bxl-python"></i>
             <div>
@@ -16,55 +61,9 @@ const Other = () => {
             </div>
           </div>
           <div className="skills__data">
-            <i className="bx bxl-c-plus-plus"></i>
+            <i className="bx bx-bot"></i>
             <div>
-              <h3 className="skills__name">C/C++</h3>
-              <span className="skills__level">Basic</span>
-            </div>
-          </div>
-
-          <div className="skills__data">
-            <i className="bx bxl-mongodb"></i>
-            <div>
-              <h3 className="skills__name">SQL/MySQL</h3>
-              <span className="skills__level">Intermediate</span>
-            </div>
-          </div>
-          <div className="skills__data">
-            <i className="bx bxl-aws"></i>
-            <div>
-              <h3 className="skills__name">AWS</h3>
-              <span className="skills__level">Basic</span>
-            </div>
-          </div>
-        </div>
-
-        <div className="skills__group">
-          <div className="skills__data">
-            <i className="bx bxl-nodejs"></i>
-            <div>
-              <h3 className="skills__name">NodeJS</h3>
-              <span className="skills__level">Intermediate</span>
-            </div>
-          </div>
-          <div className="skills__data">
-            <i className="bx bxl-mongodb"></i>
-            <div>
-              <h3 className="skills__name">MongoDB</h3>
-              <span className="skills__level">Intermediate</span>
-            </div>
-          </div>
-          <div className="skills__data">
-            <i className='bx bxs-data'></i>
-            <div>
-              <h3 className="skills__name">Supabase</h3>
-              <span className="skills__level">Intermediate</span>
-            </div>
-          </div>
-          <div className="skills__data">
-            <i className="bx bxl-figma"></i>
-            <div>
-              <h3 className="skills__name">Figma</h3>
+              <h3 className="skills__name">AI / LLM APIs</h3>
               <span className="skills__level">Intermediate</span>
             </div>
           </div>

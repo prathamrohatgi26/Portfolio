@@ -8,6 +8,7 @@ const About = lazy(() => import("./components/about/About"));
 const Skills = lazy(() => import("./components/skills/Skills"));
 const Qualification = lazy(() => import("./components/qualification/Qualification"));
 const Work = lazy(() => import("./components/work/Work"));
+const ShortsFactory = lazy(() => import("./components/shortsFactory/ShortsFactory"));
 const RecentWork = lazy(() => import("./components/recentWork/RecentWork"));
 const Contact = lazy(() => import("./components/contact/Contact"));
 const Footer = lazy(() => import("./components/footer/Footer"));
@@ -26,6 +27,7 @@ function App() {
           <Skills />
           <Qualification />
           <Work />
+          <ShortsFactory />
           <RecentWork />
           <Contact />
         </Suspense>
